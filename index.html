@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Introduction Taiwilndcss</title>
+
+    <!-- links css output -->
+    <link rel="stylesheet" href="./src/css/output.css" />
+  </head>
+  <body>
+    <header
+      class="flex flex-wrap items-center justify-between px-6 py-4 bg-gray-900 text-white shadow-md"
+    >
+      <!-- Logo -->
+      <div class="flex items-center space-x-3">
+        <img
+          src="https://via.placeholder.com/40"
+          alt="Logo"
+          class="w-10 h-10 rounded-full"
+        />
+        <h1 class="text-xl font-bold tracking-wide">DigitalLearn</h1>
+      </div>
+
+      <!-- Menu principal (caché sur mobile) -->
+      <nav class="hidden md:flex items-center space-x-8">
+        <a href="#" class="hover:text-blue-400 transition">Accueil</a>
+        <a href="#" class="hover:text-blue-400 transition">Formations</a>
+        <a href="#" class="hover:text-blue-400 transition">Événements</a>
+        <a href="#" class="hover:text-blue-400 transition">Contact</a>
+      </nav>
+
+      <!-- Bouton d’action -->
+      <button
+        class="hidden md:inline-block px-5 py-2 bg-blue-500 rounded-lg hover:bg-blue-600 transition"
+      >
+        Se connecter
+      </button>
+
+      <!-- Bouton menu mobile -->
+      <button
+        class="menu-btn md:hidden p-2 rounded-lg hover:bg-gray-800 transition"
+      >
+        <!-- Icône hamburger -->
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          class="w-6 h-6"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16"
+          />
+        </svg>
+      </button>
+
+      <!-- Menu mobile (visible quand on clique sur le burger, à gérer en JS) -->
+      <div class="mobile-menu w-full mt-4 md:hidden flex flex-col space-y-3">
+        <a href="#" class="block px-2 py-1 hover:bg-gray-800 rounded"
+          >Accueil</a
+        >
+        <a href="#" class="block px-2 py-1 hover:bg-gray-800 rounded"
+          >Formations</a
+        >
+        <a href="#" class="block px-2 py-1 hover:bg-gray-800 rounded"
+          >Événements</a
+        >
+        <a href="#" class="block px-2 py-1 hover:bg-gray-800 rounded"
+          >Contact</a
+        >
+      </div>
+    </header>
+
+    <!-- Script JS -->
+    <script src="./src/js/index.js"></script>
+  </body>
+</html>
